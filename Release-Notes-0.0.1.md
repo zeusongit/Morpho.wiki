@@ -1,6 +1,6 @@
 # Morpho Release Notes
 
-## Version 1.0.0 (December 2024)
+## Version 0.0.1 (December 2025)
 
 Initial release of Morpho - a generative geometry toolkit for Dynamo.
 
